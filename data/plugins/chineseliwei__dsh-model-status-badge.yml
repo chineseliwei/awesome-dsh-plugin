@@ -1,0 +1,6 @@
+url: https://github.com/chineseliwei/dsh-model-status-badge
+name: chineseliwei/dsh-model-status-badge
+category: ui
+description:
+  en: Shows connectivity and vision badges beside each model in the DSH composer dropdown; connectivity is probed in-house through a host llm.stream ping, and tapping a badge re-probes that model.
+  zh: 在对话输入框的模型选择列表中，为每个模型显示连通状态与视觉能力角标；连通性由插件内置的宿主 llm.stream 探测，点击角标可重新检测该模型。
